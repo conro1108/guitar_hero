@@ -1,4 +1,4 @@
-# CLAUDE.md — Fretboard
+# AGENTS.md — Fretboard
 
 ## What This Is
 

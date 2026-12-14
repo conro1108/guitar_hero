@@ -90,7 +90,7 @@ guitar_hero/
 ├── render.yaml             # Render static site deployment
 ├── Dockerfile              # Alternative container deployment
 ├── DECISIONS.md            # Why things are the way they are
-└── CLAUDE.md               # AI assistant context (ignore if working manually)
+└── AGENTS.md               # AI assistant context (ignore if working manually)
 ```
 
 ### Architecture
